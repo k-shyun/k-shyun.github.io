@@ -74,7 +74,7 @@ detail = "Department of AI Convergence, advised by Prof. Kyung-Joong Kim."
 [[news]]
 date = "2026-05"
 category = "Paper"
-content = "Convolutional IMU Transformer was published in IEEE Sensors Journal."
+content = "CoIT was published in IEEE Sensors Journal."
 detail = "Enhancing Trajectory Estimation with Convolutional IMU Transformer"
 links = [
   { label = "paper", url = "https://doi.org/10.1109/JSEN.2026.3673719" },
