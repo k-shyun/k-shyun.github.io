@@ -1,5 +1,5 @@
 # category is used for the filter chips on the home page.
-# detail and links are optional.
+# detail and links are optional. Paper dates follow each paper's publication record.
 
 [[news]]
 date = "2026-12"
@@ -14,7 +14,7 @@ links = [
 [[news]]
 date = "2026-12"
 category = "Paper"
-content = "Whirling Wishes was presented at SIGGRAPH Asia 2026 Posters."
+content = "Whirling Wishes was published in SIGGRAPH Asia 2026 Posters."
 detail = "Whirling Wishes: A Paper-and-Breath Interactive Media Installation for Hospital Waiting Spaces"
 links = [
   { label = "paper", url = "https://doi.org/10.1145/3829333.3847895" },
@@ -30,12 +30,27 @@ links = [
 ]
 
 [[news]]
-date = "2026-10"
+date = "2026-09"
+category = "Presentation"
+content = "Presented at IEEE CoG 2026 in Madrid, Spain."
+detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
+
+[[news]]
+date = "2026-09"
 category = "Paper"
-content = "Human-aligned level generation paper was published in IEEE Transactions on Games."
-detail = "Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation"
+content = "MIPCGRL was published in the IEEE CoG 2026 proceedings."
+detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
 links = [
-  { label = "paper", url = "https://doi.org/10.1109/TG.2026.3713793" },
+  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778783" },
+]
+
+[[news]]
+date = "2026-09"
+category = "Paper"
+content = "Multiverse was published in the IEEE CoG 2026 proceedings."
+detail = "Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778916" },
 ]
 
 [[news]]
@@ -49,27 +64,18 @@ links = [
 
 [[news]]
 date = "2026-08"
-category = "Paper"
-content = "MIPCGRL was presented at IEEE CoG 2026 in Madrid."
-detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
-links = [
-  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778783" },
-]
-
-[[news]]
-date = "2026-08"
-category = "Paper"
-content = "Multiverse was presented at IEEE CoG 2026 in Madrid."
-detail = "Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
-links = [
-  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778916" },
-]
-
-[[news]]
-date = "2026-08"
 category = "Education"
 content = "Completed my M.S. at GIST."
 detail = "Department of AI Convergence, advised by Prof. Kyung-Joong Kim."
+
+[[news]]
+date = "2026-07"
+category = "Paper"
+content = "Human-aligned level generation paper was published in IEEE Transactions on Games."
+detail = "Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/TG.2026.3713793" },
+]
 
 [[news]]
 date = "2026-05"
@@ -82,25 +88,17 @@ links = [
 
 [[news]]
 date = "2025-08"
+category = "Presentation"
+content = "Presented IPCGRL at IEEE CoG 2025 in Lisbon, Portugal."
+detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
+
+[[news]]
+date = "2025-08"
 category = "Paper"
-content = "IPCGRL was presented at IEEE CoG 2025 in Lisbon."
+content = "IPCGRL was published in the IEEE CoG 2025 proceedings."
 detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
 links = [
   { label = "paper", url = "https://doi.org/10.1109/CoG64752.2025.11114105" },
-]
-
-[[news]]
-date = "2024-02"
-category = "Education"
-content = "Graduated from Kangnam University, B.S. in Electronic Engineering."
-
-[[news]]
-date = "2023-09"
-category = "Paper"
-content = "Hip dysplasia keypoint detection study was published in The Journal of the Acoustical Society of Korea."
-detail = "A Comparative Study on Keypoint Detection for Developmental Dysplasia of Hip Diagnosis Using Deep Learning Models in X-Ray and Ultrasound Images"
-links = [
-  { label = "paper", url = "https://doi.org/10.7776/ASK.2023.42.5.460" },
 ]
 
 [[news]]
@@ -116,6 +114,11 @@ content = "Joined Prof. Kyung-Joong Kim's lab at GIST as an undergraduate resear
 detail = "Undergraduate Research Intern, 2024.06 - 2024.08."
 
 [[news]]
+date = "2024-02"
+category = "Education"
+content = "Graduated from Kangnam University, B.S. in Electronic Engineering."
+
+[[news]]
 date = "2023-11"
 category = "Presentation"
 content = "Poster presentation at the Fall Conference of the Korean Society of Medical & Biological Engineering, Seoul."
@@ -126,6 +129,15 @@ date = "2023-11"
 category = "Presentation"
 content = "Poster presentation at the Fall Conference of the Korean Institute of Electrical Engineers, Cheonan."
 detail = "Wireless capsule endoscopy localization with deep-learning and IMU sensor"
+
+[[news]]
+date = "2023-09"
+category = "Paper"
+content = "Hip dysplasia keypoint detection study was published in The Journal of the Acoustical Society of Korea."
+detail = "A Comparative Study on Keypoint Detection for Developmental Dysplasia of Hip Diagnosis Using Deep Learning Models in X-Ray and Ultrasound Images"
+links = [
+  { label = "paper", url = "https://doi.org/10.7776/ASK.2023.42.5.460" },
+]
 
 [[news]]
 date = "2023-06"
