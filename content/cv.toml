@@ -35,17 +35,17 @@ id = "experience"
 title = "Experience"
 
 [[sections.entries]]
-title = "Research Intern"
+title = "Undergraduate Research Intern"
 organization = "Cognition & Intelligence Lab, Gwangju Institute of Science and Technology (GIST)"
 detail = "Advised by Prof. Kyung-Joong Kim"
 bullets = [
-  "Joined the lab as a research intern and continued there as an M.S. student from September 2024.",
+  "Joined the lab as an undergraduate research intern and continued there as an M.S. student from September 2024.",
 ]
 date = "2024.06 - 2024.08"
 location = "Gwangju, South Korea"
 
 [[sections.entries]]
-title = "Undergraduate Research Intern"
+title = "Research Student"
 organization = "Kangnam University"
 detail = "P.I.: Jihun Kim, Ph.D."
 bullets = [

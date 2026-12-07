@@ -107,13 +107,13 @@ links = [
 date = "2024-09"
 category = "Education"
 content = "Started my M.S. at GIST under Prof. Kyung-Joong Kim."
-detail = "Continued in the same lab after a summer research internship."
+detail = "Continued in the same lab after a summer undergraduate research internship."
 
 [[news]]
 date = "2024-06"
 category = "Career"
-content = "Joined Prof. Kyung-Joong Kim's lab at GIST as a research intern."
-detail = "Research Intern, 2024.06 - 2024.08."
+content = "Joined Prof. Kyung-Joong Kim's lab at GIST as an undergraduate research intern."
+detail = "Undergraduate Research Intern, 2024.06 - 2024.08."
 
 [[news]]
 date = "2023-11"
@@ -136,5 +136,5 @@ detail = "A comparative study on keypoint detection for developmental dysplasia 
 [[news]]
 date = "2023-02"
 category = "Career"
-content = "Joined Prof. Jihun Kim's lab at Kangnam University as an undergraduate research intern."
+content = "Joined Prof. Jihun Kim's lab at Kangnam University as a research student."
 detail = "Research on ultrasound-based hip dysplasia diagnosis and IMU-based position estimation, 2023.02 - 2024.07."
