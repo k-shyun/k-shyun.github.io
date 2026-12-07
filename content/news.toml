@@ -4,7 +4,7 @@
 [[news]]
 date = "2026-12"
 category = "Paper"
-content = "JARD preprint released on arXiv."
+content = "JARD is under review."
 detail = "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation"
 links = [
   { label = "paper", url = "https://arxiv.org/abs/2612.01195" },
