@@ -11,13 +11,7 @@ links = [
 ]
 
 [[news]]
-date = "2026-09"
-category = "Presentation"
-content = "Presented at IEEE CoG 2026 in Madrid, Spain."
-detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
-
-[[news]]
-date = "2026-09"
+date = "2026-11"
 category = "Paper"
 content = "MIPCGRL and Multiverse were published in the IEEE CoG 2026 proceedings."
 detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning / Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
@@ -28,12 +22,9 @@ links = [
 
 [[news]]
 date = "2026-09"
-category = "Paper"
-content = "PCGRLLM was published in IEEE Transactions on Games."
-detail = "PCGRLLM: Large Language Model-Driven Reward Design for Procedural Content Generation Reinforcement Learning"
-links = [
-  { label = "paper", url = "https://doi.org/10.1109/TG.2026.3695197" },
-]
+category = "Presentation"
+content = "Presented at IEEE CoG 2026 in Madrid, Spain."
+detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
 
 [[news]]
 date = "2026-08"
@@ -52,6 +43,15 @@ links = [
 
 [[news]]
 date = "2026-05"
+category = "Paper"
+content = "PCGRLLM was published in IEEE Transactions on Games."
+detail = "PCGRLLM: Large Language Model-Driven Reward Design for Procedural Content Generation Reinforcement Learning"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/TG.2026.3695197" },
+]
+
+[[news]]
+date = "2026-03"
 category = "Paper"
 content = "CoIT was published in IEEE Sensors Journal."
 detail = "Enhancing Trajectory Estimation with Convolutional IMU Transformer"
