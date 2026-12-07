@@ -1,15 +1,41 @@
+# category is used for the filter chips on the home page.
+# detail and links are optional.
+
 [[news]]
 date = "2026-12"
-content = "New preprint on arXiv: Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation 📄"
+category = "Paper"
+content = "JARD preprint released on arXiv."
+detail = "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation"
+links = [
+  { label = "paper", url = "https://arxiv.org/abs/2612.01195" },
+  { label = "project", url = "https://eidus.github.io/safety-critical/" },
+]
 
 [[news]]
 date = "2026-09"
-content = "PCGRLLM published in IEEE Transactions on Games (vol. 18, no. 3)"
+category = "Paper"
+content = "PCGRLLM was published in IEEE Transactions on Games."
+detail = "PCGRLLM: Large Language Model-Driven Reward Design for Procedural Content Generation Reinforcement Learning"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/TG.2026.3695197" },
+]
 
 [[news]]
 date = "2026-08"
-content = "Completed my M.S. at GIST 🎓"
+category = "Education"
+content = "Completed my M.S. at GIST."
+detail = "Department of AI Convergence, advised by Prof. Kyung-Joong Kim."
 
 [[news]]
 date = "2026-05"
-content = "Convolutional IMU Transformer paper published in IEEE Sensors Journal"
+category = "Paper"
+content = "Convolutional IMU Transformer was published in IEEE Sensors Journal."
+detail = "Enhancing Trajectory Estimation with Convolutional IMU Transformer"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/JSEN.2026.3673719" },
+]
+
+[[news]]
+date = "2024-02"
+category = "Education"
+content = "Graduated from Kangnam University, B.S. in Electronic Engineering."

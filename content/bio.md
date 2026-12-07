@@ -1,5 +1,0 @@
-I hold an M.S. in Machine Learning from the Department of AI Convergence, Gwangju Institute of Science and Technology (GIST), where I was advised by [Prof. Kyung-Joong Kim](https://cilab.gist.ac.kr/hp/people/) at the [Cognition & Intelligence Lab](https://cilab.gist.ac.kr/hp/). My thesis, *Objective-Aware Representation Learning in Procedural Content Generation via RL*, studies how reinforcement learning generators can be conditioned on what a designer actually asks for.
-
-Prior to GIST, I earned a B.S. in Electronic Engineering from the Department of ICT Convergence Engineering, Kangnam University.
-
-My research interests span [world models](#tag:World%20Models), [controllable generation](#tag:Controllable%20Generation), [objective-aware representation learning](#tag:Objective-Aware%20Representation%20Learning), and [procedural content generation](#tag:Procedural%20Content%20Generation). Recent work includes language-instructed and multi-objective reinforcement learning for game level generation, LLM-driven reward design, and diffusion-based generation of safety-critical driving scenarios.
