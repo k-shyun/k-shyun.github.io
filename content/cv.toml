@@ -47,7 +47,7 @@ location = "Gwangju, South Korea"
 [[sections.entries]]
 title = "Research Student"
 organization = "Kangnam University"
-detail = "P.I.: Jihun Kim, Ph.D."
+detail = "Advised by Prof. Jihun Kim"
 bullets = [
   "Development of deep learning-based ultrasound imaging diagnosis of developmental dysplasia of the hip in infants.",
   "Development of a position estimation algorithm utilizing inertial measurement unit data and deep learning.",
