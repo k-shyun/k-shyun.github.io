@@ -12,12 +12,57 @@ links = [
 ]
 
 [[news]]
+date = "2026-12"
+category = "Paper"
+content = "Whirling Wishes was presented at SIGGRAPH Asia 2026 Posters."
+detail = "Whirling Wishes: A Paper-and-Breath Interactive Media Installation for Hospital Waiting Spaces"
+links = [
+  { label = "paper", url = "https://doi.org/10.1145/3829333.3847895" },
+]
+
+[[news]]
+date = "2026-11"
+category = "Paper"
+content = "ReCord is under review."
+detail = "ReCord: Replay Coordination for Safe and Robust Zero-Shot Coordination in Autonomous Driving"
+links = [
+  { label = "project", url = "https://kevinjeon.github.io/ReCord/index.html" },
+]
+
+[[news]]
+date = "2026-10"
+category = "Paper"
+content = "Human-aligned level generation paper was published in IEEE Transactions on Games."
+detail = "Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/TG.2026.3713793" },
+]
+
+[[news]]
 date = "2026-09"
 category = "Paper"
 content = "PCGRLLM was published in IEEE Transactions on Games."
 detail = "PCGRLLM: Large Language Model-Driven Reward Design for Procedural Content Generation Reinforcement Learning"
 links = [
   { label = "paper", url = "https://doi.org/10.1109/TG.2026.3695197" },
+]
+
+[[news]]
+date = "2026-08"
+category = "Paper"
+content = "MIPCGRL was presented at IEEE CoG 2026 in Madrid."
+detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778783" },
+]
+
+[[news]]
+date = "2026-08"
+category = "Paper"
+content = "Multiverse was presented at IEEE CoG 2026 in Madrid."
+detail = "Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778916" },
 ]
 
 [[news]]
@@ -36,6 +81,24 @@ links = [
 ]
 
 [[news]]
+date = "2025-08"
+category = "Paper"
+content = "IPCGRL was presented at IEEE CoG 2025 in Lisbon."
+detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
+links = [
+  { label = "paper", url = "https://doi.org/10.1109/CoG64752.2025.11114105" },
+]
+
+[[news]]
 date = "2024-02"
 category = "Education"
 content = "Graduated from Kangnam University, B.S. in Electronic Engineering."
+
+[[news]]
+date = "2023-09"
+category = "Paper"
+content = "Hip dysplasia keypoint detection study was published in The Journal of the Acoustical Society of Korea."
+detail = "A Comparative Study on Keypoint Detection for Developmental Dysplasia of Hip Diagnosis Using Deep Learning Models in X-Ray and Ultrasound Images"
+links = [
+  { label = "paper", url = "https://doi.org/10.7776/ASK.2023.42.5.460" },
+]
