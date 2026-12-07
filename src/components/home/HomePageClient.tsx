@@ -64,6 +64,19 @@ interface HomePageClientProps {
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
+// Dot and label colour per news category (class names must stay literal for Tailwind).
+const CATEGORY_COLORS: Record<string, { dot: string; text: string }> = {
+  Paper: { dot: "bg-rose-400", text: "text-rose-400" },
+  Presentation: { dot: "bg-amber-400", text: "text-amber-400" },
+  Education: { dot: "bg-sky-400", text: "text-sky-400" },
+  Career: { dot: "bg-emerald-400", text: "text-emerald-400" },
+};
+const DEFAULT_CATEGORY_COLOR = { dot: "bg-neutral-400", text: "text-neutral-500" };
+
+function categoryColor(category?: string) {
+  return (category && CATEGORY_COLORS[category]) || DEFAULT_CATEGORY_COLOR;
+}
+
 const sectionHeading = 'text-2xl font-serif font-bold text-primary';
 const mutedText = 'text-neutral-600 dark:text-neutral-500';
 const externalLink = 'hover:text-accent transition-colors';
@@ -187,6 +200,9 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
                     : 'bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-500 hover:text-accent'
                 }`}
               >
+                {name !== "All" && (
+                  <span className={`inline-block w-1.5 h-1.5 rounded-full mr-1.5 align-middle ${categoryColor(name).dot}`} />
+                )}
                 {name}
               </button>
             ))}
@@ -219,9 +235,9 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
                       className="group flex items-start gap-3 text-sm rounded-lg -mx-3 px-3 py-2 outline-none transition-colors hover:bg-neutral-100 focus-within:bg-neutral-100 dark:hover:bg-neutral-800 dark:focus-within:bg-neutral-800"
                     >
                       <span className={`w-12 flex-shrink-0 ${mutedText}`}>{splitDate(item.date).month}</span>
-                      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
+                      <span className={`mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0 ${categoryColor(item.category).dot}`} />
                       {item.category && (
-                        <span className={`hidden sm:block w-20 flex-shrink-0 text-xs mt-0.5 ${mutedText}`}>
+                        <span className={`hidden sm:block w-20 flex-shrink-0 text-xs mt-0.5 ${categoryColor(item.category).text}`}>
                           {item.category}
                         </span>
                       )}
