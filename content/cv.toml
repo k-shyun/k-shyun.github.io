@@ -35,13 +35,6 @@ id = "skills"
 title = "Skills"
 
 [[sections.entries]]
-title = "Languages"
-bullets = [
-  "Korean (native)",
-  "English (advanced)",
-]
-
-[[sections.entries]]
 title = "Programming"
 bullets = [
   "Python (primary): PyTorch, JAX, TensorFlow",
