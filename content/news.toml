@@ -38,19 +38,11 @@ detail = "Multi-Objective Instruction-Aware Representation Learning in Procedura
 [[news]]
 date = "2026-09"
 category = "Paper"
-content = "MIPCGRL was published in the IEEE CoG 2026 proceedings."
-detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
+content = "MIPCGRL and Multiverse were published in the IEEE CoG 2026 proceedings."
+detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning / Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
 links = [
-  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778783" },
-]
-
-[[news]]
-date = "2026-09"
-category = "Paper"
-content = "Multiverse was published in the IEEE CoG 2026 proceedings."
-detail = "Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
-links = [
-  { label = "paper", url = "https://doi.org/10.1109/CoG67430.2026.11778916" },
+  { label = "MIPCGRL paper", url = "https://doi.org/10.1109/CoG67430.2026.11778783" },
+  { label = "Multiverse paper", url = "https://doi.org/10.1109/CoG67430.2026.11778916" },
 ]
 
 [[news]]
