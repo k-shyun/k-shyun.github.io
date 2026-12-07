@@ -62,7 +62,7 @@ links = [
 [[news]]
 date = "2025-08"
 category = "Presentation"
-content = "Presented IPCGRL at IEEE CoG 2025 in Lisbon, Portugal."
+content = "Presented at IEEE CoG 2025 in Lisbon, Portugal."
 detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
 
 [[news]]
