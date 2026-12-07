@@ -66,10 +66,10 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 
 // Dot and label colour per news category (class names must stay literal for Tailwind).
 const CATEGORY_COLORS: Record<string, { dot: string; text: string }> = {
-  Paper: { dot: "bg-rose-400", text: "text-rose-400" },
-  Presentation: { dot: "bg-amber-400", text: "text-amber-400" },
-  Education: { dot: "bg-sky-400", text: "text-sky-400" },
-  Career: { dot: "bg-emerald-400", text: "text-emerald-400" },
+  Paper: { dot: "bg-rose-600 dark:bg-rose-400", text: "text-rose-700 dark:text-rose-400" },
+  Presentation: { dot: "bg-amber-600 dark:bg-amber-400", text: "text-amber-700 dark:text-amber-400" },
+  Education: { dot: "bg-sky-600 dark:bg-sky-400", text: "text-sky-700 dark:text-sky-400" },
+  Career: { dot: "bg-emerald-600 dark:bg-emerald-400", text: "text-emerald-700 dark:text-emerald-400" },
 };
 const DEFAULT_CATEGORY_COLOR = { dot: "bg-neutral-400", text: "text-neutral-500" };
 
