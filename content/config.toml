@@ -1,29 +1,29 @@
 [site]
-title = "Yujin Kim"
-description = "M.S. in AI from GIST, working on LLM-based agents, game AI, and recommendation systems."
+title = "Sung-Hyun Kim"
+description = "M.S. in AI from GIST, working on world models, controllable generation, and procedural content generation via reinforcement learning."
 favicon = "/favicon.svg"
-last_updated = "December 4, 2026"
+last_updated = "December 7, 2026"
 
 [author]
-name = "Yujin Kim"
+name = "Sung-Hyun Kim"
 title = "M.S. in Artificial Intelligence"
 institution = "GIST"
-avatar = "/bio.png"
+avatar = "/avatar.svg"
 
 [social]
 # Contact information (leave blank or delete to hide)
 
-email = "gaimuj32315@gmail.com"
+email = "st4889ha@gmail.com"
 location = "Gwangju, South Korea"
 location_url = "https://www.google.com/maps/search/?api=1&query=Gwangju+Institute+of+Science+and+Technology"
 location_details = [
   "Gwangju Institute of Science and Technology (GIST),",
   "123 Cheomdan-gwagiro, Buk-gu, Gwangju 61005, South Korea"
 ]
-google_scholar = "https://scholar.google.com/citations?user=3KRjx9sAAAAJ&hl=ko"
+google_scholar = "https://scholar.google.com/citations?user=dPhV6HcAAAAJ&hl=ko"
 orcid = ""
-github = "https://github.com/eidus"
-linkedin = "https://www.linkedin.com/in/yujin-kim-44608a310"
+github = "https://github.com/k-shyun"
+linkedin = ""
 
 [features]
 # Show a like button on the about page
@@ -34,7 +34,7 @@ enable_one_page_mode = false
 
 [i18n]
 enabled = false
-locales = ["ko", "en"]
+locales = ["en"]
 default_locale = "en"
 # "auto" means the locale will be determined by the browser's language setting, "fixed" means the locale will be fixed to the default locale (but can be switched still, if you want to disable, set "enable=false")
 mode = "auto"
@@ -66,11 +66,11 @@ href = "/publications"
 # target = "teaching"
 # href = "/teaching"
 
-[[navigation]]
-title = "Awards"
-type = "page"
-target = "awards"
-href = "/awards"
+# [[navigation]]
+# title = "Awards"
+# type = "page"
+# target = "awards"
+# href = "/awards"
 
 # [[navigation]]
 # title = "Services"
@@ -83,3 +83,4 @@ title = "CV"
 type = "page"
 target = "cv"
 href = "/cv"
+

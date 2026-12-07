@@ -1,58 +1,41 @@
 ## Education
 
-**Gwangju Institute of Science and Technology (GIST)**, Gwangju, Korea, *2024.09 - 2026.08*
-M.S. in Artificial Intelligence, AI Graduate School (Advisor: [Prof. Kyung-Joong Kim](https://cilab.gist.ac.kr/hp/people/))
-- Thesis: *BanPickMaker: Meta-Aware Cold-Start Champion Recommendation for Evolving League of Legends Drafts*
+**Gwangju Institute of Science and Technology (GIST)**, Gwangju, Korea, *2026.08*
+M.S. in Machine Learning, Department of AI Convergence (Advisor: [Prof. Kyung-Joong Kim](https://cilab.gist.ac.kr/hp/people/))
+- Thesis: *Objective-Aware Representation Learning in Procedural Content Generation via RL*
+- GPA: **3.70 / 4.50**
 
-**Hallym University**, Chuncheon, Korea, *2020.03 - 2024.02*
-B.S. in Software (Major in Big Data), B.A. in Business Administration
-- GPA: **4.37 / 4.5 (Rank 1 / 89)**
+**Kangnam University**, Yongin, Korea, *2024.02*
+B.Eng. in Electronic Engineering, Department of ICT Convergence Engineering
+- GPA: **3.66 / 4.50**
 
 ## Research Interests
 
-- LLM-based agents, cold-start & constrained recommendation, multimodal state recognition, game AI
-
-## Research Experience
-
-**Graduate Researcher**, [Cognition & Intelligence Lab.](https://cilab.gist.ac.kr/hp/), GIST (Advisor: [Prof. Kyung-Joong Kim](https://cilab.gist.ac.kr/hp/people/))
-*2024.09 - 2026.08*
-- Designed an inductive ranker representing candidates by LLM-derived semantic profiles, patch-level behavioral priors, and strictly causal temporal evidence, enabling recommendation for items never seen during training.
-- Built the full data pipeline (110K+ training instances) from three heterogeneous sources.
-
-**Undergraduate Researcher**, [A.I. Accelerated Computing Lab.](https://aiac.hallym.ac.kr/), Hallym University (Advisor: Prof. Jeong-Gun Lee)
-*2023.05 - 2024.02*
-- Developed a multi-decoder DNN for semantic segmentation using pseudo depth-map information, improving iIoU by 2% over the baseline.
+- World models, controllable generation, objective-aware representation learning, procedural content generation
 
 ## Publications
 
-See the full list with abstracts and links on the [Publications](/publications) page.
+See the full list with links on the [Publications](/publications) page. († : co-first author)
 
-**International**
-- S.-H. Kim, H.-C. Jeon, Yujin Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation," CVPR 2027 (submitted)
-- S. Karten, J. Grigsby, ..., Yujin Kim, et al., "The PokeAgent Challenge: Competitive and Long-Context Learning at Scale," NeurIPS 2026 ED Track
-- Y. Lee, Yujin Kim, K.-J. Kim, "Beyond Detection: Full Minimap State Reconstruction in MOBA Games," IEEE Conference on Games (CoG) 2026
-- Y. Lee, Yujin Kim, K.-J. Kim, "Synthetic-to-Real Transfer Learning for League of Legends Minimap Object Detection (Student Abstract)," AAAI 2026
-- Yujin Kim, H. Lee, H.-T. Joo, K.-J. Kim, "Viewport Tracking Model for Automatic Observing in League of Legends," IEEE Conference on Games (CoG) 2025
+**Journal**
+- I.-C. Baek, S.-Y. Lee, **S.-H. Kim**, G.-H. Hwang, K.-J. Kim, "Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation," IEEE Transactions on Games, 2026
+- I.-C. Baek, **S.-H. Kim**, S. Earle, Z. Jiang, J.-H. Noh, J. Togelius, K.-J. Kim, "PCGRLLM: Large Language Model-Driven Reward Design for Procedural Content Generation Reinforcement Learning," IEEE Transactions on Games, vol. 18, no. 3, pp. 529-542, Sept. 2026
+- **S.-H. Kim**†, S.-Y. Noh†, S. Jeong, C. Kim, H. Lee, J. Kim, "Enhancing Trajectory Estimation with Convolutional IMU Transformer," IEEE Sensors Journal, vol. 26, no. 9, pp. 14207-14218, May 2026
+- **S.-H. Kim**, K. Lee, S.-W. Lee, J.-H. Chang, J.-Y. Hwang, J. Kim, "A Comparative Study on Keypoint Detection for Developmental Dysplasia of Hip Diagnosis Using Deep Learning Models in X-Ray and Ultrasound Images," The Journal of the Acoustical Society of Korea, 2023 (SCOPUS)
 
-**Domestic**
-- Yujin Kim, H.-T. Joo, S.-Y. Park, S.-G. Lee, K.-J. Kim, "Learning a Champion Detection Model for Game State Estimation from the Minimap in League of Legends," KSC 2024, pp. 268-270, 2024
-- Yujin Kim, D.-Y. Kim, J.-G. Lee, "A Multi-Decoder DNN Model for High Accuracy Segmentation using Pseudo Depth-Map and Efficient Training Strategy," ASK 2024, pp. 727-730 (Outstanding Paper Award)
-- D.-H. Kang, Yujin Kim, Y.-R. Yeon, B.-I. Kwak, "Implementation of Framework for Machine Learning-Based Network Intrusion Detection and Situational Analysis Solutions," CISC-W'23, 2023 (Outstanding Paper Award)
+**Conference**
+- Y. Park, Y. Lee, **S.-H. Kim**, E. Kwon, E. Song, K.-J. Kim, "Whirling Wishes: A Paper-and-Breath Interactive Media Installation for Hospital Waiting Spaces," SIGGRAPH Asia 2026 Posters, Art. no. 20, pp. 1-3
+- **S.-H. Kim**, G.-H. Hwang, I.-C. Baek, S.-Y. Lee, K.-J. Kim, "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning," IEEE Conference on Games (CoG) 2026
+- I.-C. Baek, J.-Y. Jung, **S.-H. Kim**, G.-H. Hwang, K.-J. Kim, "Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation," IEEE Conference on Games (CoG) 2026
+- I.-C. Baek†, **S.-H. Kim**†, S.-Y. Lee, D.-H. Kim, K.-J. Kim, "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation," IEEE Conference on Games (CoG) 2025
 
-## Competition Awards
-
-- **1st Place, Track 1: Lightweights** - Orak Game Agent Challenge 2025, hosted by KRAFTON AI (*2026.03*)
-  Designed an LLM agent that delegates stochastic search to an expectimax-based recommender and reserves the LLM for final action selection; structured the module output (validity, expected value, rank) to eliminate numeric comparison errors, with re-prompting as a safeguard against invalid moves.
-- **2nd Place, Track 1: Battling (Gen 1)** - PokeAgent Challenge, Team 4thLesson (*2025.11*)
-  Led data pipeline construction and self-play data collection: scaled the training set from 190K to 1.3M samples via local-ladder self-play across 19 baseline models and intermediate checkpoints.
-- **4th Prize** - SW-Centered Universities Joint AI Competition (satellite image building segmentation) (*2023.08*)
-- **3rd Prize** - Software Capstone Design, Hallym University (*2023.06*)
-- **Excellent Presentation Prize** - Gangwon SW Festival (*2023.08*)
-- **President's Award** - Hallym University (*2024.02*)
+**Under Review**
+- **S.-H. Kim**, H.-C. Jeon, Y. Kim, S.-H. Lee, K.-J. Kim, "Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation," 2026 ([arXiv:2612.01195](https://arxiv.org/abs/2612.01195))
+- H.-C. Jeon, W. You, **S.-H. Kim**, E. Vinitsky, K.-J. Kim, "ReCord: Replay Coordination for Safe and Robust Zero-Shot Coordination in Autonomous Driving," 2026 ([project page](https://kevinjeon.github.io/ReCord/index.html))
 
 ## Skills
 
-- **Programming:** Python, R
-- **Frameworks:** PyTorch
-- **Areas:** Transformer / sequential models, recommendation, computer vision, imitation & reinforcement learning, LLM prompting and tool design
-- **Certificate:** ADsP (2023.03)
+- **Languages:** Korean (native), English (advanced)
+- **Programming:** Python (primary), C, C# (Unity), C++, MATLAB
+- **Frameworks:** PyTorch, JAX, TensorFlow
+- **Hardware:** Arduino, ATmega128 (Atmel Studio), IMU sensors, BLDC motors

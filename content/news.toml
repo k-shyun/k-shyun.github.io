@@ -1,11 +1,15 @@
 [[news]]
+date = "2026-12"
+content = "New preprint on arXiv: Joint Adversarial–Reactive Diffusion for Safety-Critical Scenario Generation 📄"
+
+[[news]]
+date = "2026-09"
+content = "PCGRLLM published in IEEE Transactions on Games (vol. 18, no. 3)"
+
+[[news]]
 date = "2026-08"
-content = "Completed my M.S. in Artificial Intelligence at GIST 🎓"
+content = "Completed my M.S. at GIST 🎓"
 
 [[news]]
-date = "2026-03"
-content = "Won 1st Place, Track 1: Lightweights at the Orak Game Agent Challenge 2025 (hosted by KRAFTON AI) 🏆"
-
-[[news]]
-date = "2025-11"
-content = "Won 2nd Place, Track 1: Battling (Gen 1) at the PokeAgent Challenge with Team 4thLesson 🥈"
+date = "2026-05"
+content = "Convolutional IMU Transformer paper published in IEEE Sensors Journal"

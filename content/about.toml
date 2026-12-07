@@ -3,10 +3,10 @@ title = "About"
 
 [profile]
 research_interests = [
-  "LLM-based Agents",
-  "Cold-start Recommendation",
-  "Multimodal State Recognition",
-  "Game AI"
+  "World Models",
+  "Controllable Generation",
+  "Objective-Aware Representation Learning",
+  "Procedural Content Generation"
 ]
 
 [[sections]]
