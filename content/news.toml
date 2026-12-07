@@ -13,7 +13,7 @@ links = [
 [[news]]
 date = "2026-11"
 category = "Paper"
-content = "MIPCGRL and Multiverse were published in the proceedings of the IEEE Conference on Games (CoG) 2026."
+content = "MIPCGRL and Multiverse were published in the proceedings of the IEEE Conference on Games 2026."
 detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning / Multiverse: Language-Conditioned Multi-Game Level Blending via Shared Representation"
 links = [
   { label = "MIPCGRL paper", url = "https://doi.org/10.1109/CoG67430.2026.11778783" },
@@ -23,7 +23,7 @@ links = [
 [[news]]
 date = "2026-09"
 category = "Presentation"
-content = "Oral presentation at the IEEE Conference on Games (CoG) 2026 in Madrid, Spain."
+content = "Oral presentation at the IEEE Conference on Games 2026 in Madrid, Spain."
 detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
 
 [[news]]
@@ -62,13 +62,13 @@ links = [
 [[news]]
 date = "2025-08"
 category = "Presentation"
-content = "Oral presentation at the IEEE Conference on Games (CoG) 2025 in Lisbon, Portugal."
+content = "Oral presentation at the IEEE Conference on Games 2025 in Lisbon, Portugal."
 detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
 
 [[news]]
 date = "2025-08"
 category = "Paper"
-content = "IPCGRL was published in the proceedings of the IEEE Conference on Games (CoG) 2025."
+content = "IPCGRL was published in the proceedings of the IEEE Conference on Games 2025."
 detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
 links = [
   { label = "paper", url = "https://doi.org/10.1109/CoG64752.2025.11114105" },
