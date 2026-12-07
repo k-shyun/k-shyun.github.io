@@ -1,3 +1,69 @@
-type = "text"
+type = "cv"
 title = "CV"
-source = "cv.md"
+
+# Each section has an id (used for the side index), a title, and entries.
+# Entry fields: title, organization, detail, bullets, date, location (all optional except title).
+
+[[sections]]
+id = "education"
+title = "Education"
+
+[[sections.entries]]
+title = "M.S."
+organization = "Gwangju Institute of Science and Technology (GIST)"
+detail = "Machine Learning, Department of AI Convergence"
+bullets = [
+  "Thesis: Objective-Aware Representation Learning in Procedural Content Generation via RL",
+  "Advisor: Prof. Kyung-Joong Kim",
+  "GPA: 3.70 / 4.50",
+]
+date = "2026.08"
+location = "Gwangju, South Korea"
+
+[[sections.entries]]
+title = "B.Eng."
+organization = "Kangnam University"
+detail = "Electronic Engineering, Department of ICT Convergence Engineering"
+bullets = [
+  "GPA: 3.66 / 4.50",
+]
+date = "2024.02"
+location = "Yongin, South Korea"
+
+[[sections]]
+id = "skills"
+title = "Skills"
+
+[[sections.entries]]
+title = "Languages"
+bullets = [
+  "Korean (native)",
+  "English (advanced)",
+]
+
+[[sections.entries]]
+title = "Programming"
+bullets = [
+  "Python (primary): PyTorch, JAX, TensorFlow",
+  "C, C# (Unity), C++, MATLAB",
+]
+
+[[sections.entries]]
+title = "Hardware"
+bullets = [
+  "Arduino, ATmega128 (Atmel Studio)",
+  "IMU sensors, BLDC motors",
+]
+
+[[sections]]
+id = "interests"
+title = "Interests"
+
+[[sections.entries]]
+title = "Research Interests"
+bullets = [
+  "World Models",
+  "Controllable Generation",
+  "Objective-Aware Representation Learning",
+  "Procedural Content Generation",
+]
