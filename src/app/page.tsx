@@ -70,6 +70,7 @@ function loadPageDataForLocale(locale: string | undefined): HomePageLocaleData {
   const tagline = aboutConfig?.profile?.tagline;
   const cvConfig = getPageConfig<CvPageConfig>('cv', locale);
   const education = cvConfig?.sections?.find((section) => section.id === 'education')?.entries;
+  const experience = cvConfig?.sections?.find((section) => section.id === 'experience')?.entries;
 
   let pagesToShow: PageData[] = [];
 
@@ -138,6 +139,7 @@ function loadPageDataForLocale(locale: string | undefined): HomePageLocaleData {
     researchInterests,
     tagline,
     education,
+    experience,
     pagesToShow,
   };
 }

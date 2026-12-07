@@ -17,7 +17,7 @@ bullets = [
   "Advisor: Prof. Kyung-Joong Kim",
   "GPA: 3.70 / 4.50",
 ]
-date = "2026.08"
+date = "2024.09 - 2026.08"
 location = "Gwangju, South Korea"
 
 [[sections.entries]]
@@ -28,6 +28,31 @@ bullets = [
   "GPA: 3.66 / 4.50",
 ]
 date = "2024.02"
+location = "Yongin, South Korea"
+
+[[sections]]
+id = "experience"
+title = "Experience"
+
+[[sections.entries]]
+title = "Research Intern"
+organization = "Cognition & Intelligence Lab, Gwangju Institute of Science and Technology (GIST)"
+detail = "Advised by Prof. Kyung-Joong Kim"
+bullets = [
+  "Joined the lab as a research intern and continued there as an M.S. student from September 2024.",
+]
+date = "2024.06 - 2024.08"
+location = "Gwangju, South Korea"
+
+[[sections.entries]]
+title = "Undergraduate Research Intern"
+organization = "Kangnam University"
+detail = "P.I.: Jihun Kim, Ph.D."
+bullets = [
+  "Development of deep learning-based ultrasound imaging diagnosis of developmental dysplasia of the hip in infants.",
+  "Development of a position estimation algorithm utilizing inertial measurement unit data and deep learning.",
+]
+date = "2023.02 - 2024.07"
 location = "Yongin, South Korea"
 
 [[sections]]

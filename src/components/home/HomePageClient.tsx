@@ -53,6 +53,7 @@ export interface HomePageLocaleData {
   researchInterests?: string[];
   tagline?: string;
   education?: CvEntry[];
+  experience?: CvEntry[];
   pagesToShow: PageData[];
 }
 
@@ -337,16 +338,16 @@ function Focus({ interests }: { interests?: string[] }) {
   );
 }
 
-function Education({ entries }: { entries?: CvEntry[] }) {
+function EntryList({ title, entries, last }: { title: string; entries?: CvEntry[]; last?: boolean }) {
   if (!entries || entries.length === 0) return null;
 
   return (
-    <section className="py-10">
-      <h2 className={`${sectionHeading} mb-6`}>Education</h2>
+    <section className={last ? "py-10" : "py-10 border-b border-neutral-200 dark:border-neutral-800"}>
+      <h2 className={`${sectionHeading} mb-6`}>{title}</h2>
       <div className="space-y-8">
         {entries.map((entry, index) => (
           <div key={index} className="sm:flex sm:gap-6">
-            <p className={`sm:w-28 flex-shrink-0 text-sm mb-1 sm:mb-0 sm:pt-0.5 ${mutedText}`}>{entry.date}</p>
+            <p className={`sm:w-40 flex-shrink-0 text-sm mb-1 sm:mb-0 sm:pt-0.5 ${mutedText}`}>{entry.date}</p>
             <div className="min-w-0">
               <h3 className="font-semibold text-primary">
                 {entry.title}
@@ -437,7 +438,8 @@ export default function HomePageClient({ dataByLocale, defaultLocale }: HomePage
       ))}
 
       <Focus interests={data.researchInterests} />
-      <Education entries={data.education} />
+      <EntryList title="Experience" entries={data.experience} />
+      <EntryList title="Education" entries={data.education} last={true} />
     </motion.div>
   );
 }

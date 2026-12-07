@@ -102,3 +102,39 @@ detail = "A Comparative Study on Keypoint Detection for Developmental Dysplasia 
 links = [
   { label = "paper", url = "https://doi.org/10.7776/ASK.2023.42.5.460" },
 ]
+
+[[news]]
+date = "2024-09"
+category = "Education"
+content = "Started my M.S. at GIST under Prof. Kyung-Joong Kim."
+detail = "Continued in the same lab after a summer research internship."
+
+[[news]]
+date = "2024-06"
+category = "Career"
+content = "Joined Prof. Kyung-Joong Kim's lab at GIST as a research intern."
+detail = "Research Intern, 2024.06 - 2024.08."
+
+[[news]]
+date = "2023-11"
+category = "Presentation"
+content = "Poster presentation at the Fall Conference of the Korean Society of Medical & Biological Engineering, Seoul."
+detail = "Comparative Study of Deep Learning Models Based on Ultrasound Images of Developmental Hip Dysplasia"
+
+[[news]]
+date = "2023-11"
+category = "Presentation"
+content = "Poster presentation at the Fall Conference of the Korean Institute of Electrical Engineers, Cheonan."
+detail = "Wireless capsule endoscopy localization with deep-learning and IMU sensor"
+
+[[news]]
+date = "2023-06"
+category = "Presentation"
+content = "Oral presentation at the Spring Conference of the Acoustical Society of Korea, Jeju."
+detail = "A comparative study on keypoint detection for developmental dysplasia of hip diagnosis using deep learning models in X-ray and ultrasound images"
+
+[[news]]
+date = "2023-02"
+category = "Career"
+content = "Joined Prof. Jihun Kim's lab at Kangnam University as an undergraduate research intern."
+detail = "Research on ultrasound-based hip dysplasia diagnosis and IMU-based position estimation, 2023.02 - 2024.07."
