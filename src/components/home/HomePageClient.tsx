@@ -143,7 +143,8 @@ function Hero({ data }: { data: HomePageLocaleData }) {
 
 function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
   const [category, setCategory] = useState<string>('All');
-  const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
+  // Only the most recent year starts open; the rest open on click or via "Show all".
+  const [openYears, setOpenYears] = useState<Record<string, boolean>>({});
 
   const categories = useMemo(() => {
     const found = Array.from(new Set(items.map((item) => item.category).filter((c): c is string => Boolean(c))));
@@ -167,6 +168,8 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
   }, [items, category]);
 
   if (items.length === 0) return null;
+
+  const allOpen = groups.every((group, groupIndex) => openYears[group.year] ?? groupIndex === 0);
 
   return (
     <section className="py-10 border-b border-neutral-200 dark:border-neutral-800">
@@ -192,15 +195,15 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
       </div>
 
       <div className="space-y-6">
-        {groups.map((group) => {
-          const isCollapsed = Boolean(collapsed[group.year]);
+        {groups.map((group, groupIndex) => {
+          const isCollapsed = !(openYears[group.year] ?? groupIndex === 0);
           return (
             <div key={group.year}>
               <div className="flex items-center gap-3 mb-3">
                 <span className="w-12 text-sm font-semibold text-primary">{group.year}</span>
                 <span className="flex-1 border-t border-neutral-200 dark:border-neutral-800" />
                 <button
-                  onClick={() => setCollapsed((prev) => ({ ...prev, [group.year]: !isCollapsed }))}
+                  onClick={() => setOpenYears((prev) => ({ ...prev, [group.year]: isCollapsed }))}
                   className={`text-xs ${mutedText} hover:text-accent transition-colors`}
                 >
                   {group.items.length} {group.items.length === 1 ? 'item' : 'items'} {isCollapsed ? '▾' : '▴'}
@@ -245,6 +248,19 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
           );
         })}
       </div>
+
+      {groups.length > 1 && (
+        <div className="mt-8 text-center">
+          <button
+            onClick={() =>
+              setOpenYears(allOpen ? {} : groups.reduce<Record<string, boolean>>((acc, group) => ({ ...acc, [group.year]: true }), {}))
+            }
+            className="px-4 py-1.5 rounded-full border border-neutral-200 dark:border-neutral-800 text-sm text-neutral-700 dark:text-neutral-600 hover:text-accent hover:border-accent transition-colors"
+          >
+            {allOpen ? "Show less ▴" : "Show all ▾"}
+          </button>
+        </div>
+      )}
     </section>
   );
 }
