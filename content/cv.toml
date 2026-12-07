@@ -52,7 +52,7 @@ bullets = [
   "Development of deep learning-based ultrasound imaging diagnosis of developmental dysplasia of the hip in infants.",
   "Development of a position estimation algorithm utilizing inertial measurement unit data and deep learning.",
 ]
-date = "2023.02 - 2024.07"
+date = "2023.02 - 2024.08"
 location = "Yongin, South Korea"
 
 [[sections]]
