@@ -288,7 +288,7 @@ function FeaturedResearch({
               <p className={`text-sm mb-3 ${mutedText}`}>
                 {displayAuthors.map((author, index) => (
                   <span key={index}>
-                    <span className={author.isHighlighted ? 'font-semibold text-neutral-900 dark:text-neutral-800' : ''}>
+                    <span className={author.isHighlighted ? 'font-semibold text-accent' : ''}>
                       {author.name}
                     </span>
                     {author.isCoAuthor && <sup>†</sup>}
