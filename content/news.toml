@@ -63,7 +63,7 @@ detail = "Department of AI Convergence, advised by Prof. Kyung-Joong Kim."
 [[news]]
 date = "2026-07"
 category = "Paper"
-content = "Human-aligned level generation paper was published in IEEE Transactions on Games."
+content = "VIPCGRL was published in IEEE Transactions on Games."
 detail = "Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation"
 links = [
   { label = "paper", url = "https://doi.org/10.1109/TG.2026.3713793" },
