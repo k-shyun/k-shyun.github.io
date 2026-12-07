@@ -23,7 +23,7 @@ links = [
 [[news]]
 date = "2026-09"
 category = "Presentation"
-content = "Presented at IEEE CoG 2026 in Madrid, Spain."
+content = "Oral presentation at IEEE CoG 2026 in Madrid, Spain."
 detail = "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning"
 
 [[news]]
@@ -62,7 +62,7 @@ links = [
 [[news]]
 date = "2025-08"
 category = "Presentation"
-content = "Presented at IEEE CoG 2025 in Lisbon, Portugal."
+content = "Oral presentation at IEEE CoG 2025 in Lisbon, Portugal."
 detail = "IPCGRL: Language-Instructed Reinforcement Learning for Procedural Level Generation"
 
 [[news]]
