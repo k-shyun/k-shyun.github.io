@@ -36,6 +36,7 @@ export interface Publication {
   url?: string;
   code?: string;
   project?: string;
+  sortDate?: string;
   pdfUrl?: string;
   tags: string[];
   keywords?: string[];
