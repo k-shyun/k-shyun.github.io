@@ -211,9 +211,13 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
               </div>
 
               {!isCollapsed && (
-                <ul className="space-y-4">
+                <ul className="space-y-1">
                   {group.items.map((item, index) => (
-                    <li key={`${item.date}-${index}`} className="flex items-start gap-3 text-sm">
+                    <li
+                      key={`${item.date}-${index}`}
+                      tabIndex={0}
+                      className="group flex items-start gap-3 text-sm rounded-lg -mx-3 px-3 py-2 outline-none transition-colors hover:bg-neutral-100 focus-within:bg-neutral-100 dark:hover:bg-neutral-800 dark:focus-within:bg-neutral-800"
+                    >
                       <span className={`w-12 flex-shrink-0 ${mutedText}`}>{splitDate(item.date).month}</span>
                       <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />
                       {item.category && (
@@ -223,22 +227,27 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
                       )}
                       <div className="min-w-0">
                         <p className="text-neutral-800 dark:text-neutral-700 font-medium">{item.content}</p>
-                        {item.detail && <p className={`mt-1 text-xs ${mutedText}`}>{item.detail}</p>}
-                        {item.links && item.links.length > 0 && (
-                          <p className="mt-1 text-xs text-accent space-x-3">
-                            {item.links.map((link) => (
-                              <a
-                                key={link.label}
-                                href={link.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="hover:underline"
-                              >
-                                {link.label} ↗
-                              </a>
-                            ))}
-                          </p>
-                        )}
+                        {/* Details stay folded until the row is hovered or focused */}
+                        <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out group-hover:grid-rows-[1fr] group-focus-within:grid-rows-[1fr]">
+                          <div className="overflow-hidden">
+                            {item.detail && <p className={`mt-1 text-xs ${mutedText}`}>{item.detail}</p>}
+                            {item.links && item.links.length > 0 && (
+                              <p className="mt-1 text-xs text-accent space-x-3">
+                                {item.links.map((link) => (
+                                  <a
+                                    key={link.label}
+                                    href={link.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:underline"
+                                  >
+                                    {link.label} ↗
+                                  </a>
+                                ))}
+                              </p>
+                            )}
+                          </div>
+                        </div>
                       </div>
                     </li>
                   ))}
