@@ -71,6 +71,17 @@ export default function PublicationsList({ config, publications, embedded = fals
         });
     }, [publications, searchQuery, selectedYear, selectedType, selectedKeyword]);
 
+    // Group into journal / conference / under review sections
+    const groupedPublications = useMemo(() => {
+        const isUnderReview = (pub: Publication) => (pub.venue || "").toLowerCase().includes("under review");
+        const groups = [
+            { title: "Journal Publications", items: filteredPublications.filter(p => !isUnderReview(p) && p.type !== "conference") },
+            { title: "Conference Publications", items: filteredPublications.filter(p => !isUnderReview(p) && p.type === "conference") },
+            { title: "Under Review", items: filteredPublications.filter(isUnderReview) },
+        ];
+        return groups.filter(group => group.items.length > 0);
+    }, [filteredPublications]);
+
     const toggleKeyword = (keyword: string) => {
         setSelectedKeyword(prev => (prev === keyword ? 'all' : keyword));
     };
@@ -240,13 +251,18 @@ export default function PublicationsList({ config, publications, embedded = fals
             </div>
 
             {/* Publications Grid */}
-            <div className="space-y-6">
+            <div className="space-y-10">
                 {filteredPublications.length === 0 ? (
                     <div className="text-center py-12 text-neutral-500">
                         {messages.publications.noResults}
                     </div>
                 ) : (
-                    filteredPublications.map((pub, index) => (
+                    groupedPublications.map((group) => (
+                        <section key={group.title} className="space-y-6">
+                            <h2 className={`${embedded ? "text-xl" : "text-2xl"} font-serif font-bold text-primary pt-2 border-b border-neutral-200 dark:border-neutral-800 pb-2`}>
+                                {group.title}
+                            </h2>
+                            {group.items.map((pub, index) => (
                         <motion.div
                             key={pub.id}
                             initial={{ opacity: 0, y: 20 }}
@@ -327,6 +343,16 @@ export default function PublicationsList({ config, publications, embedded = fals
                                                 className="inline-flex items-center px-3 py-1 rounded-md text-xs font-medium bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-accent hover:text-white transition-colors"
                                             >
                                                 {messages.publications.paper}
+                                            </a>
+                                        )}
+                                        {pub.project && (
+                                            <a
+                                                href={pub.project}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center px-3 py-1 rounded-md text-xs font-medium bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:bg-accent hover:text-white transition-colors"
+                                            >
+                                                Project Page
                                             </a>
                                         )}
                                         {pub.code && (
@@ -414,6 +440,8 @@ export default function PublicationsList({ config, publications, embedded = fals
                                 </div>
                             </div>
                         </motion.div>
+                            ))}
+                        </section>
                     ))
                 )}
             </div>
