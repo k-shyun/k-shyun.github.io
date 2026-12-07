@@ -4,29 +4,10 @@
 [[news]]
 date = "2026-12"
 category = "Paper"
-content = "JARD is under review."
-detail = "Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation"
-links = [
-  { label = "paper", url = "https://arxiv.org/abs/2612.01195" },
-  { label = "project", url = "https://eidus.github.io/safety-critical/" },
-]
-
-[[news]]
-date = "2026-12"
-category = "Paper"
 content = "Whirling Wishes was published in SIGGRAPH Asia 2026 Posters."
 detail = "Whirling Wishes: A Paper-and-Breath Interactive Media Installation for Hospital Waiting Spaces"
 links = [
   { label = "paper", url = "https://doi.org/10.1145/3829333.3847895" },
-]
-
-[[news]]
-date = "2026-11"
-category = "Paper"
-content = "ReCord is under review."
-detail = "ReCord: Replay Coordination for Safe and Robust Zero-Shot Coordination in Autonomous Driving"
-links = [
-  { label = "project", url = "https://kevinjeon.github.io/ReCord/index.html" },
 ]
 
 [[news]]
