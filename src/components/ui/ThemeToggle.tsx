@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import type { ReactNode } from 'react';
 import { motion } from 'framer-motion';
 import { SunIcon, MoonIcon, ComputerDesktopIcon } from '@heroicons/react/24/outline';
-import { useThemeStore, type Theme } from '@/lib/stores/themeStore';
+import { useThemeStore, resolveTheme, type Theme } from '@/lib/stores/themeStore';
 import { useMessages } from '@/lib/i18n/useMessages';
 import { cn } from '@/lib/utils';
 
@@ -54,7 +54,9 @@ export function ThemeToggle() {
     );
   }
 
-  const currentTheme = themes.find((t) => t.value === theme) || themes[0];
+  // Follows the system setting until clicked; a click switches between light and dark.
+  const effective = resolveTheme(theme);
+  const currentTheme = themes.find((t) => t.value === effective) || themes[0];
 
   return (
     <div className="relative">
@@ -63,12 +65,7 @@ export function ThemeToggle() {
         whileTap={{ scale: 0.95 }}
         type="button"
         onMouseDown={(e) => e.preventDefault()}
-        onClick={() => {
-          const order: Theme[] = ['system', 'light', 'dark'];
-          const index = order.indexOf(theme);
-          const next = order[(index + 1) % order.length];
-          setTheme(next);
-        }}
+        onClick={() => setTheme(effective === 'dark' ? 'light' : 'dark')}
         className={cn(
           'flex items-center justify-center w-10 h-10 rounded-lg',
           'border border-neutral-200 bg-background hover:bg-neutral-50',
@@ -79,14 +76,12 @@ export function ThemeToggle() {
         title={`${messages.theme.currentTheme}: ${currentTheme.label}. ${messages.theme.cycleTheme}.`}
       >
         <motion.div
-          key={theme}
+          key={effective}
           initial={{ rotate: -180, opacity: 0 }}
           animate={{ rotate: 0, opacity: 1 }}
           transition={{ duration: 0.3 }}
         >
-          {theme === 'system' ? (
-            <ComputerDesktopIcon className="h-4 w-4" />
-          ) : theme === 'dark' ? (
+          {effective === 'dark' ? (
             <MoonIcon className="h-4 w-4" />
           ) : (
             <SunIcon className="h-4 w-4" />

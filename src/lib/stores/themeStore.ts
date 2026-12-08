@@ -12,8 +12,8 @@ interface ThemeStore {
 export const useThemeStore = create<ThemeStore>()(
   persist(
     (set, get) => ({
-      // Default to the light theme
-      theme: 'light',
+      // Default to system preference
+      theme: 'system',
       setTheme: (theme: Theme) => {
         set({ theme });
         updateTheme(theme);
@@ -27,7 +27,7 @@ export const useThemeStore = create<ThemeStore>()(
       },
     }),
     {
-      name: 'theme-storage-v2',
+      name: 'theme-storage-v3',
       storage: createJSONStorage(() => {
         if (typeof window !== 'undefined') {
           return localStorage;
