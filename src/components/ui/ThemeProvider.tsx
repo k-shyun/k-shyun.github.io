@@ -9,7 +9,7 @@ type MediaQueryListWithDeprecated = MediaQueryList & {
 };
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const { theme } = useThemeStore();
+  const { theme, setTheme } = useThemeStore();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -32,8 +32,12 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
     // If following system, update on OS preference changes
     let media: MediaQueryList | null = null;
-    const onChange = () => apply();
-    if (theme === 'system' && typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+    // When the system setting changes, drop any manual choice and follow it again
+    const onChange = () => {
+      if (theme === 'system') apply();
+      else setTheme('system');
+    };
+    if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
       media = window.matchMedia('(prefers-color-scheme: dark)') as MediaQueryListWithDeprecated;
       try {
         media.addEventListener('change', onChange);
@@ -53,7 +57,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
         }
       }
     };
-  }, [theme, mounted]);
+  }, [theme, mounted, setTheme]);
 
   // Prevent flash of unstyled content
   if (!mounted) {

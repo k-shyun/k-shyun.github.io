@@ -28,10 +28,8 @@ export const useThemeStore = create<ThemeStore>()(
     }),
     {
       name: 'theme-storage-v3',
+      // The choice is not kept between visits: each visit starts from the system setting.
       storage: createJSONStorage(() => {
-        if (typeof window !== 'undefined') {
-          return localStorage;
-        }
         return {
           getItem: () => null,
           setItem: () => { },

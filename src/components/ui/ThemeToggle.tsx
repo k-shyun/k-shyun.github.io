@@ -39,11 +39,18 @@ function useThemeOptions(): ThemeOption[] {
 export function ThemeToggle() {
   const { theme, setTheme } = useThemeStore();
   const [mounted, setMounted] = useState(false);
+  const [, setSystemTick] = useState(0);
   const messages = useMessages();
   const themes = useThemeOptions();
 
   useEffect(() => {
     setMounted(true);
+    // Re-render when the system setting changes so the icon matches it
+    if (typeof window.matchMedia !== 'function') return;
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = () => setSystemTick((n) => n + 1);
+    media.addEventListener?.('change', onChange);
+    return () => media.removeEventListener?.('change', onChange);
   }, []);
 
   if (!mounted) {
