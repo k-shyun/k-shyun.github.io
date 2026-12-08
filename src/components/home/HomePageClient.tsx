@@ -101,7 +101,7 @@ function Hero({ data }: { data: HomePageLocaleData }) {
   ];
 
   return (
-    <section className="flex flex-col-reverse gap-8 md:flex-row md:items-start md:justify-between pb-10 border-b border-neutral-200 dark:border-neutral-800">
+    <section className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between pb-10 border-b border-neutral-200 dark:border-neutral-800">
       <div className="max-w-xl">
         <p className="text-sm font-medium text-accent mb-2">
           {author.title}, {author.institution}
@@ -244,7 +244,7 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
                       <div className="min-w-0">
                         <p className="text-neutral-800 dark:text-neutral-700 font-medium">{item.content}</p>
                         {/* Details stay folded until the row is hovered or focused */}
-                        <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out group-hover:grid-rows-[1fr] group-focus-within:grid-rows-[1fr]">
+                        <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out group-hover:grid-rows-[1fr] group-focus-within:grid-rows-[1fr] [@media(hover:none)]:grid-rows-[1fr]">
                           <div className="overflow-hidden">
                             {item.detail && <p className={`mt-1 text-xs ${mutedText}`}>{item.detail}</p>}
                             {item.links && item.links.length > 0 && (
