@@ -158,6 +158,8 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
   const [category, setCategory] = useState<string>('All');
   // Only the most recent year starts open; the rest open on click or via "Show all".
   const [openYears, setOpenYears] = useState<Record<string, boolean>>({});
+  // Row opened by a tap/click (touch screens have no hover)
+  const [openItem, setOpenItem] = useState<string | null>(null);
 
   const categories = useMemo(() => {
     const found = Array.from(new Set(items.map((item) => item.category).filter((c): c is string => Boolean(c))));
@@ -228,11 +230,15 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
 
               {!isCollapsed && (
                 <ul className="space-y-1">
-                  {group.items.map((item, index) => (
+                  {group.items.map((item, index) => {
+                    const itemKey = `${group.year}-${item.date}-${index}`;
+                    const isOpen = openItem === itemKey;
+                    return (
                     <li
-                      key={`${item.date}-${index}`}
+                      key={itemKey}
                       tabIndex={0}
-                      className="group flex items-start gap-3 text-sm rounded-lg -mx-3 px-3 py-2 outline-none transition-colors hover:bg-neutral-100 focus-within:bg-neutral-100 dark:hover:bg-neutral-800 dark:focus-within:bg-neutral-800"
+                      onClick={() => setOpenItem(isOpen ? null : itemKey)}
+                      className={`group flex items-start gap-3 text-sm rounded-lg -mx-3 px-3 py-2 outline-none transition-colors cursor-pointer hover:bg-neutral-100 dark:hover:bg-neutral-800 [@media(hover:hover)]:focus-within:bg-neutral-100 dark:[@media(hover:hover)]:focus-within:bg-neutral-800 ${isOpen ? 'bg-neutral-100 dark:bg-neutral-800' : ''}`}
                     >
                       <span className={`w-12 flex-shrink-0 ${mutedText}`}>{splitDate(item.date).month}</span>
                       <span className={`mt-1.5 w-1.5 h-1.5 rounded-full flex-shrink-0 ${categoryColor(item.category).dot}`} />
@@ -243,12 +249,12 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
                       )}
                       <div className="min-w-0">
                         <p className="text-neutral-800 dark:text-neutral-700 font-medium">{item.content}</p>
-                        {/* Details stay folded until the row is hovered or focused */}
-                        <div className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-out group-hover:grid-rows-[1fr] group-focus-within:grid-rows-[1fr] [@media(hover:none)]:grid-rows-[1fr]">
+                        {/* Details stay folded until the row is hovered/focused (mouse) or tapped (touch) */}
+                        <div className={`grid transition-[grid-template-rows] duration-300 ease-out group-hover:grid-rows-[1fr] [@media(hover:hover)]:group-focus-within:grid-rows-[1fr] ${isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
                           <div className="overflow-hidden">
                             {item.detail && <p className={`mt-1 text-xs ${mutedText}`}>{item.detail}</p>}
                             {item.links && item.links.length > 0 && (
-                              <p className="mt-1 text-xs text-accent space-x-3">
+                              <p className="mt-1 text-xs text-accent space-x-3" onClick={(e) => e.stopPropagation()}>
                                 {item.links.map((link) => (
                                   <a
                                     key={link.label}
@@ -266,7 +272,8 @@ function NewsTimeline({ items, title }: { items: NewsItem[]; title?: string }) {
                         </div>
                       </div>
                     </li>
-                  ))}
+                  );
+                  })}
                 </ul>
               )}
             </div>
